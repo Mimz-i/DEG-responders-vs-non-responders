@@ -1,0 +1,84 @@
+Category,Symbol,Notes
+Direct anti-apoptotic BCL2-family (targets),BCL2,Primary anti-apoptotic targets of pan-BH3 mimetics
+Direct anti-apoptotic BCL2-family (targets),BCL2L1,Primary anti-apoptotic targets of pan-BH3 mimetics
+Direct anti-apoptotic BCL2-family (targets),MCL1,Primary anti-apoptotic targets of pan-BH3 mimetics
+Direct anti-apoptotic BCL2-family (targets),BCL2A1,Primary anti-apoptotic targets of pan-BH3 mimetics
+Direct anti-apoptotic BCL2-family (targets),BCL2L2,Primary anti-apoptotic targets of pan-BH3 mimetics
+Direct anti-apoptotic BCL2-family (targets),BCL2L10,Primary anti-apoptotic targets of pan-BH3 mimetics
+Pro-apoptotic effectors,BAX,MOMP executioners
+Pro-apoptotic effectors,BAK1,MOMP executioners
+Pro-apoptotic effectors,BOK,MOMP executioners
+BH3-only proteins,BCL2L11,Upstream pro-apoptotic signals
+BH3-only proteins,BBC3,Upstream pro-apoptotic signals
+BH3-only proteins,PMAIP1,Upstream pro-apoptotic signals
+BH3-only proteins,BID,Upstream pro-apoptotic signals
+BH3-only proteins,BAD,Upstream pro-apoptotic signals
+BH3-only proteins,BIK,Upstream pro-apoptotic signals
+BH3-only proteins,BMF,Upstream pro-apoptotic signals
+BH3-only proteins,HRK,Upstream pro-apoptotic signals
+BH3-only proteins,BNIP3,Upstream pro-apoptotic signals
+BH3-only proteins,BNIP3L,Upstream pro-apoptotic signals
+Apoptosome & caspases,APAF1,Caspase cascade
+Apoptosome & caspases,CASP9,Caspase cascade
+Apoptosome & caspases,CASP3,Caspase cascade
+Apoptosome & caspases,CASP7,Caspase cascade
+Apoptosome & caspases,CASP8,Caspase cascade
+Apoptosome & caspases,CASP2,Caspase cascade
+Inhibitor of apoptosis proteins,XIAP,IAP axis and antagonists
+Inhibitor of apoptosis proteins,BIRC2,IAP axis and antagonists
+Inhibitor of apoptosis proteins,BIRC3,IAP axis and antagonists
+Inhibitor of apoptosis proteins,BIRC5,IAP axis and antagonists
+Inhibitor of apoptosis proteins,BIRC6,IAP axis and antagonists
+Inhibitor of apoptosis proteins,DIABLO,IAP axis and antagonists
+Inhibitor of apoptosis proteins,HTRA2,IAP axis and antagonists
+MCL1 regulation (stability/turnover),FBXW7,MCL1 ubiquitination/transcription
+MCL1 regulation (stability/turnover),HUWE1,MCL1 ubiquitination/transcription
+MCL1 regulation (stability/turnover),MARCH5,MCL1 ubiquitination/transcription
+MCL1 regulation (stability/turnover),USP9X,MCL1 ubiquitination/transcription
+MCL1 regulation (stability/turnover),GSK3B,MCL1 ubiquitination/transcription
+MCL1 regulation (stability/turnover),CDK9,MCL1 ubiquitination/transcription
+UPR/ER-stress,EIF2AK3,UPR nodes and CHOP
+UPR/ER-stress,ATF6,UPR nodes and CHOP
+UPR/ER-stress,ERN1,UPR nodes and CHOP
+UPR/ER-stress,XBP1,UPR nodes and CHOP
+UPR/ER-stress,HSPA5,UPR nodes and CHOP
+UPR/ER-stress,PPP1R15A,UPR nodes and CHOP
+UPR/ER-stress,DDIT3,UPR nodes and CHOP
+UPR/ER-stress,ATF4,UPR nodes and CHOP
+Autophagy/Lysosome,BECN1,Autophagy core and lysosome
+Autophagy/Lysosome,PIK3C3,Autophagy core and lysosome
+Autophagy/Lysosome,PIK3R4,Autophagy core and lysosome
+Autophagy/Lysosome,ATG14,Autophagy core and lysosome
+Autophagy/Lysosome,UVRAG,Autophagy core and lysosome
+Autophagy/Lysosome,ATG5,Autophagy core and lysosome
+Autophagy/Lysosome,ATG7,Autophagy core and lysosome
+Autophagy/Lysosome,ATG12,Autophagy core and lysosome
+Autophagy/Lysosome,ATG16L1,Autophagy core and lysosome
+Autophagy/Lysosome,MAP1LC3B,Autophagy core and lysosome
+Autophagy/Lysosome,SQSTM1,Autophagy core and lysosome
+Autophagy/Lysosome,GABARAP,Autophagy core and lysosome
+Autophagy/Lysosome,GABARAPL1,Autophagy core and lysosome
+Autophagy/Lysosome,OPTN,Autophagy core and lysosome
+Autophagy/Lysosome,TBK1,Autophagy core and lysosome
+Autophagy/Lysosome,TFEB,Autophagy core and lysosome
+Autophagy/Lysosome,TFE3,Autophagy core and lysosome
+Autophagy/Lysosome,LAMP1,Autophagy core and lysosome
+Autophagy/Lysosome,LAMP2,Autophagy core and lysosome
+Autophagy/Lysosome,CTSD,Autophagy core and lysosome
+Autophagy/Lysosome,CTSL,Autophagy core and lysosome
+PI3K_AKT_mTOR signaling,PIK3CA,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,PIK3CB,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,AKT1,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,AKT2,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,PTEN,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,MTOR,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,RPTOR,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,RICTOR,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,TSC1,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,TSC2,mTORC1/2 nodes
+PI3K_AKT_mTOR signaling,RHEB,mTORC1/2 nodes
+Drug transporters,ABCB1,Transporters affecting exposure
+Drug transporters,ABCC1,Transporters affecting exposure
+Drug transporters,ABCG2,Transporters affecting exposure
+Drug transporters,SLC22A1,Transporters affecting exposure
+Drug transporters,SLC22A3,Transporters affecting exposure

@@ -1,0 +1,67 @@
+Category,Symbol,Notes
+Direct PARP targets,PARP1,PARylation machinery and counter-enzyme
+Direct PARP targets,PARP2,PARylation machinery and counter-enzyme
+Direct PARP targets,PARP3,PARylation machinery and counter-enzyme
+Direct PARP targets,PARG,PARylation machinery and counter-enzyme
+Base excision repair (BER),XRCC1,BER core and end-processing
+Base excision repair (BER),LIG3,BER core and end-processing
+Base excision repair (BER),POLB,BER core and end-processing
+Base excision repair (BER),APEX1,BER core and end-processing
+Base excision repair (BER),FEN1,BER core and end-processing
+Base excision repair (BER),PNKP,BER core and end-processing
+Base excision repair (BER),UNG,BER core and end-processing
+Base excision repair (BER),NEIL1,BER core and end-processing
+Base excision repair (BER),NEIL2,BER core and end-processing
+Base excision repair (BER),NEIL3,BER core and end-processing
+Homologous recombination (HRR),BRCA1,HR repair genes
+Homologous recombination (HRR),BRCA2,HR repair genes
+Homologous recombination (HRR),PALB2,HR repair genes
+Homologous recombination (HRR),RAD51,HR repair genes
+Homologous recombination (HRR),RAD51B,HR repair genes
+Homologous recombination (HRR),RAD51C,HR repair genes
+Homologous recombination (HRR),RAD51D,HR repair genes
+Homologous recombination (HRR),RAD52,HR repair genes
+Homologous recombination (HRR),RAD54L,HR repair genes
+Homologous recombination (HRR),RAD54B,HR repair genes
+Homologous recombination (HRR),BRIP1,HR repair genes
+Homologous recombination (HRR),BARD1,HR repair genes
+Replication stress & fork protection,SLFN11,Fork stability and checkpoint
+Replication stress & fork protection,ATR,Fork stability and checkpoint
+Replication stress & fork protection,CHEK1,Fork stability and checkpoint
+Replication stress & fork protection,CHEK2,Fork stability and checkpoint
+Replication stress & fork protection,ATM,Fork stability and checkpoint
+Replication stress & fork protection,MRE11,Fork stability and checkpoint
+Replication stress & fork protection,RAD50,Fork stability and checkpoint
+Replication stress & fork protection,NBN,Fork stability and checkpoint
+Replication stress & fork protection,TIMELESS,Fork stability and checkpoint
+Replication stress & fork protection,CLSPN,Fork stability and checkpoint
+Replication stress & fork protection,SMARCAL1,Fork stability and checkpoint
+Replication stress & fork protection,ZRANB3,Fork stability and checkpoint
+Replication stress & fork protection,HLTF,Fork stability and checkpoint
+Fanconi anemia pathway,FANCA,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCB,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCC,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCE,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCF,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCG,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCI,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCL,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCM,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,FANCD2,Interstrand crosslink repair / HRR interface
+Fanconi anemia pathway,BRCA2,Interstrand crosslink repair / HRR interface
+NHEJ & alt-EJ,PRKDC,End-joining pathways influencing PARPi response
+NHEJ & alt-EJ,LIG4,End-joining pathways influencing PARPi response
+NHEJ & alt-EJ,XRCC4,End-joining pathways influencing PARPi response
+NHEJ & alt-EJ,XRCC5,End-joining pathways influencing PARPi response
+NHEJ & alt-EJ,XRCC6,End-joining pathways influencing PARPi response
+NHEJ & alt-EJ,POLQ,End-joining pathways influencing PARPi response
+NHEJ & alt-EJ,PARP1,End-joining pathways influencing PARPi response
+NHEJ & alt-EJ,TP53BP1,End-joining pathways influencing PARPi response
+Translesion & damage tolerance,RAD18,TLS and damage tolerance
+Translesion & damage tolerance,REV1,TLS and damage tolerance
+Translesion & damage tolerance,REV3L,TLS and damage tolerance
+Translesion & damage tolerance,REV7,TLS and damage tolerance
+Translesion & damage tolerance,PCNA,TLS and damage tolerance
+Drug transporters,ABCB1,Efflux affecting PARPi disposition
+Drug transporters,ABCC1,Efflux affecting PARPi disposition
+Drug transporters,ABCG2,Efflux affecting PARPi disposition
